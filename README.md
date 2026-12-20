@@ -25,8 +25,7 @@
 
 管理员和商家账号建议**使用上表所示的已有账号**，便于看到已有商品、订单和测评数据。
 
-
-![Product Experience](docs/product-cards.jpg =800x)
+<img src="docs/product-cards.jpg" alt="Product Experience" style="width: 50%; height: auto;">
 
 
 ## **二、推荐体验路线**
